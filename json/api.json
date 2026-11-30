@@ -315,5 +315,37 @@
         "district": null,
         "last_update": "2026-11-30T10:45:34",
         "last_announcement": "2026-11-30T09:55:00"
+    },
+    "IN-26-08741": {
+        "description": {
+            "INCIDENT_HEADING_EN": "Road Incident",
+            "INCIDENT_HEADING_CN": "道路事故",
+            "INCIDENT_DETAIL_EN": "Full Commissioning of the Central Kowloon Bypass on 6 December 2026",
+            "INCIDENT_DETAIL_CN": "中九龍繞道於2026年12月6日全線開通",
+            "LOCATION_EN": null,
+            "LOCATION_CN": null,
+            "DISTRICT_EN": null,
+            "DISTRICT_CN": null,
+            "DIRECTION_EN": null,
+            "DIRECTION_CN": null,
+            "NEAR_LANDMARK_EN": null,
+            "NEAR_LANDMARK_CN": null,
+            "BETWEEN_LANDMARK_EN": null,
+            "BETWEEN_LANDMARK_CN": null,
+            "LATITUDE": null,
+            "LONGITUDE": null
+        },
+        "message": {
+            "2026-11-30T12:00:00": {
+                "INCIDENT_STATUS_EN": "NEW",
+                "INCIDENT_STATUS_CN": "最新情況",
+                "ID": "150777",
+                "CONTENT_EN": "Upon full commissioning of the Central Kowloon Bypass on 6 December 2026,  a flat toll of $8 applies to all vehicle types. Motorists who have yet to apply for an HKeToll vehicle tag and account should do so as soon as possible, and to set up auto-payment to enjoy a hassle-free toll payment experience.",
+                "CONTENT_CN": "中九龍繞道於2026年12月6日全線開通，所有車種由同日起劃一收費8元。駕駛人士如未申請「易通行」車輛貼及戶口，請盡早申請，並設定自動繳費，以享有更順暢的繳費體驗。"
+            }
+        },
+        "district": null,
+        "last_update": "2026-11-30T20:24:25",
+        "last_announcement": "2026-11-30T12:00:00"
     }
 }
