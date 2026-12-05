@@ -272,5 +272,37 @@
         "district": null,
         "last_update": "2026-12-06T01:52:57",
         "last_announcement": "2026-12-05T19:09:00"
+    },
+    "IN-26-08741": {
+        "description": {
+            "INCIDENT_HEADING_EN": "Road Incident",
+            "INCIDENT_HEADING_CN": "道路事故",
+            "INCIDENT_DETAIL_EN": "Full Commissioning of the Central Kowloon Bypass on 6 December 2026",
+            "INCIDENT_DETAIL_CN": "中九龍繞道於2026年12月6日全線開通",
+            "LOCATION_EN": null,
+            "LOCATION_CN": null,
+            "DISTRICT_EN": null,
+            "DISTRICT_CN": null,
+            "DIRECTION_EN": null,
+            "DIRECTION_CN": null,
+            "NEAR_LANDMARK_EN": null,
+            "NEAR_LANDMARK_CN": null,
+            "BETWEEN_LANDMARK_EN": null,
+            "BETWEEN_LANDMARK_CN": null,
+            "LATITUDE": null,
+            "LONGITUDE": null
+        },
+        "message": {
+            "2026-12-06T07:00:00": {
+                "INCIDENT_STATUS_EN": "UPDATED",
+                "INCIDENT_STATUS_CN": "更新情況",
+                "ID": "151159",
+                "CONTENT_EN": "Upon full commissioning of the Central Kowloon Bypass at 7:00 am on 6 December 2026, a flat toll of $8 applies to all vehicle types.",
+                "CONTENT_CN": "中九龍繞道已於2026年12月6日上午7時全線開通，所有車種劃一收費8元。"
+            }
+        },
+        "district": null,
+        "last_update": "2026-12-06T07:42:37",
+        "last_announcement": "2026-12-06T07:00:00"
     }
 }
