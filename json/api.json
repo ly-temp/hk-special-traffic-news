@@ -314,5 +314,37 @@
         "district": null,
         "last_update": "2026-12-11T15:48:33",
         "last_announcement": "2026-12-11T11:20:00"
+    },
+    "IN-26-09098": {
+        "description": {
+            "INCIDENT_HEADING_EN": "Other Incident",
+            "INCIDENT_HEADING_CN": "其他事故",
+            "INCIDENT_DETAIL_EN": "Special Arrangements at Rumsey Street Car Park during the 94th INTERPOL General Assembly (Ended)",
+            "INCIDENT_DETAIL_CN": "國際刑警組織第94屆全體大會期間林士街停車場的特別安排 (完結)",
+            "LOCATION_EN": null,
+            "LOCATION_CN": null,
+            "DISTRICT_EN": null,
+            "DISTRICT_CN": null,
+            "DIRECTION_EN": null,
+            "DIRECTION_CN": null,
+            "NEAR_LANDMARK_EN": null,
+            "NEAR_LANDMARK_CN": null,
+            "BETWEEN_LANDMARK_EN": null,
+            "BETWEEN_LANDMARK_CN": null,
+            "LATITUDE": null,
+            "LONGITUDE": null
+        },
+        "message": {
+            "2026-12-11T17:45:00": {
+                "INCIDENT_STATUS_EN": "NEW",
+                "INCIDENT_STATUS_CN": "最新情況",
+                "ID": "151657",
+                "CONTENT_EN": "Special Arrangements at Rumsey Street Car Park during the 94th INTERPOL General Assembly (Ended)\n\nThe entire 7/F and 8/F (including 77 numbers of EV charging facilities) of Rumsey Street Carpark have been re-opened at 4 p.m. on 11 December 2026 (Friday) for use by the public.",
+                "CONTENT_CN": "國際刑警組織第94屆全體大會期間林士街停車場的特別安排(完結)\n\n林士街停車場七樓及八樓全層(包括77個電動車充電設施)已於2026年12月11日(星期五)下午4時起重新開放予公眾使用。"
+            }
+        },
+        "district": null,
+        "last_update": "2026-12-12T08:51:22",
+        "last_announcement": "2026-12-11T17:45:00"
     }
 }
