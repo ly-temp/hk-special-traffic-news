@@ -346,5 +346,83 @@
         "district": null,
         "last_update": "2026-12-12T08:51:22",
         "last_announcement": "2026-12-11T17:45:00"
+    },
+    "IN-26-09144": {
+        "description": {
+            "INCIDENT_HEADING_EN": "Ferry Incident",
+            "INCIDENT_HEADING_CN": "渡輪事故",
+            "INCIDENT_DETAIL_EN": "vessel breakdown",
+            "INCIDENT_DETAIL_CN": "機件故障",
+            "LOCATION_EN": null,
+            "LOCATION_CN": null,
+            "DISTRICT_EN": null,
+            "DISTRICT_CN": null,
+            "DIRECTION_EN": null,
+            "DIRECTION_CN": null,
+            "NEAR_LANDMARK_EN": null,
+            "NEAR_LANDMARK_CN": null,
+            "BETWEEN_LANDMARK_EN": null,
+            "BETWEEN_LANDMARK_CN": null,
+            "LATITUDE": null,
+            "LONGITUDE": null
+        },
+        "message": {
+            "2026-12-13T08:16:00": {
+                "INCIDENT_STATUS_EN": "UPDATED",
+                "INCIDENT_STATUS_CN": "更新情況",
+                "ID": "151765",
+                "CONTENT_EN": "Transport Department has received notification, the following ferry service(s) will be or have been resumed: Fortune Ferry Company Limited -Central to Hung Hom : resumes at 08:30 am -Hung Hom to Central : resumes at 08:10 am",
+                "CONTENT_CN": "運輸署接獲通知，以下渡輪服務將會或已經恢復服務: 富裕小輪有限公司 -中環至紅磡:上午08時30分恢復 -紅磡至中環:上午08時10分恢復"
+            },
+            "2026-12-13T09:20:00": {
+                "INCIDENT_STATUS_EN": "UPDATED",
+                "INCIDENT_STATUS_CN": "更新情況",
+                "ID": "151770",
+                "CONTENT_EN": "Transport Department has received notification, due to vessel breakdown, the following ferry services have been suspended.\nFortune Ferry Company Limited\nHung Hom to Central: suspended from 08:10 am onwards\nCentral to Hung Hom: suspended from 08:30 am onwards.",
+                "CONTENT_CN": "運輸署接獲通知，因機件故障，以下渡輪服務已經暫停服務。\n富裕小輪有限公司\n紅磡至中環方向:上午0810起暫停服務\n中環至紅磡方向:上午0830起暫停服務。"
+            },
+            "2026-12-13T09:40:00": {
+                "INCIDENT_STATUS_EN": "UPDATED",
+                "INCIDENT_STATUS_CN": "更新情況",
+                "ID": "151771",
+                "CONTENT_EN": "Transport Department has received notification, the following ferry services will be resumed:\nFortune Ferry Company Limited\n-Central to Hung Hom : resumes at 09:50 am\n-Hung Hom to Central : resumes at 09:30 am.",
+                "CONTENT_CN": "運輸署接獲通知，以下渡輪服務將會恢復服務:\n富裕小輪有限公司\n-中環至紅磡:上午09時50分恢復\n-紅磡至中環:上午09時30分恢復。"
+            }
+        },
+        "district": null,
+        "last_update": "2026-12-13T13:57:30",
+        "last_announcement": "2026-12-13T09:40:00"
+    },
+    "IN-26-09147": {
+        "description": {
+            "INCIDENT_HEADING_EN": "Rainstorm Incident",
+            "INCIDENT_HEADING_CN": "暴雨事故",
+            "INCIDENT_DETAIL_EN": "Amber Rainstorm Warning Signal",
+            "INCIDENT_DETAIL_CN": "黃色暴雨警告信號",
+            "LOCATION_EN": null,
+            "LOCATION_CN": null,
+            "DISTRICT_EN": null,
+            "DISTRICT_CN": null,
+            "DIRECTION_EN": null,
+            "DIRECTION_CN": null,
+            "NEAR_LANDMARK_EN": null,
+            "NEAR_LANDMARK_CN": null,
+            "BETWEEN_LANDMARK_EN": null,
+            "BETWEEN_LANDMARK_CN": null,
+            "LATITUDE": null,
+            "LONGITUDE": null
+        },
+        "message": {
+            "2026-12-13T09:50:00": {
+                "INCIDENT_STATUS_EN": "NEW",
+                "INCIDENT_STATUS_CN": "最新情況",
+                "ID": "151773",
+                "CONTENT_EN": "Amber Rainstorm Warning Signal is in force. Due to wet weather and slippery roads, Transport Department appeals motorists and the commuters to: i. plan the journey in advance; ii. allow more traveling time; iii. drive with extra care and patience; and iv. take heed of traffic situation particularly at busy junctions with obstructive views.",
+                "CONTENT_CN": "黃色暴雨警告信號現已生效，天雨路滑，運輸署呼籲駕駛人士及乘客須: i.提早計劃行程路線； ii.預留充裕時間出門； iii.小心駕駛及保持忍讓；及 iv.留意交通情況，特别在視線受阻的繁忙路口。"
+            }
+        },
+        "district": null,
+        "last_update": "2026-12-13T13:57:30",
+        "last_announcement": "2026-12-13T09:50:00"
     }
 }
