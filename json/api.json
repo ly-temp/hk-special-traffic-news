@@ -1,36 +1,4 @@
 {
-    "IN-26-09098": {
-        "description": {
-            "INCIDENT_HEADING_EN": "Other Incident",
-            "INCIDENT_HEADING_CN": "其他事故",
-            "INCIDENT_DETAIL_EN": "Special Arrangements at Rumsey Street Car Park during the 94th INTERPOL General Assembly (Ended)",
-            "INCIDENT_DETAIL_CN": "國際刑警組織第94屆全體大會期間林士街停車場的特別安排 (完結)",
-            "LOCATION_EN": null,
-            "LOCATION_CN": null,
-            "DISTRICT_EN": null,
-            "DISTRICT_CN": null,
-            "DIRECTION_EN": null,
-            "DIRECTION_CN": null,
-            "NEAR_LANDMARK_EN": null,
-            "NEAR_LANDMARK_CN": null,
-            "BETWEEN_LANDMARK_EN": null,
-            "BETWEEN_LANDMARK_CN": null,
-            "LATITUDE": null,
-            "LONGITUDE": null
-        },
-        "message": {
-            "2026-12-11T17:45:00": {
-                "INCIDENT_STATUS_EN": "NEW",
-                "INCIDENT_STATUS_CN": "最新情況",
-                "ID": "151657",
-                "CONTENT_EN": "Special Arrangements at Rumsey Street Car Park during the 94th INTERPOL General Assembly (Ended)\n\nThe entire 7/F and 8/F (including 77 numbers of EV charging facilities) of Rumsey Street Carpark have been re-opened at 4 p.m. on 11 December 2026 (Friday) for use by the public.",
-                "CONTENT_CN": "國際刑警組織第94屆全體大會期間林士街停車場的特別安排(完結)\n\n林士街停車場七樓及八樓全層(包括77個電動車充電設施)已於2026年12月11日(星期五)下午4時起重新開放予公眾使用。"
-            }
-        },
-        "district": null,
-        "last_update": "2026-12-12T08:51:22",
-        "last_announcement": "2026-12-11T17:45:00"
-    },
     "IN-26-09144": {
         "description": {
             "INCIDENT_HEADING_EN": "Ferry Incident",
@@ -140,5 +108,69 @@
         "district": null,
         "last_update": "2026-12-14T05:11:18",
         "last_announcement": "2026-12-13T15:25:00"
+    },
+    "IN-26-09184": {
+        "description": {
+            "INCIDENT_HEADING_EN": "High Rail Incident",
+            "INCIDENT_HEADING_CN": "高鐵事故",
+            "INCIDENT_DETAIL_EN": "High Speed Rail adds temporary train trips",
+            "INCIDENT_DETAIL_CN": "高速鐵路加開臨時列車服務",
+            "LOCATION_EN": null,
+            "LOCATION_CN": null,
+            "DISTRICT_EN": null,
+            "DISTRICT_CN": null,
+            "DIRECTION_EN": null,
+            "DIRECTION_CN": null,
+            "NEAR_LANDMARK_EN": null,
+            "NEAR_LANDMARK_CN": null,
+            "BETWEEN_LANDMARK_EN": null,
+            "BETWEEN_LANDMARK_CN": null,
+            "LATITUDE": null,
+            "LONGITUDE": null
+        },
+        "message": {
+            "2026-12-14T19:55:00": {
+                "INCIDENT_STATUS_EN": "NEW",
+                "INCIDENT_STATUS_CN": "最新情況",
+                "ID": "151858",
+                "CONTENT_EN": "Transport Department has received notification from MTR Corporation Limited that, in response to the demand, the High Speed Rail will add the following temporary train trips:\n\nFrom Hong Kong West Kowloon Station to Futian Station\n\n• 19 and 20 December 2026:\nG5834, G5836, G5838, G5840, G5842, G5844, G5846, G5848, G5850, G5852, G5854, G5856 and G5868\n\nFrom Futian Station to Hong Kong West Kowloon Station\n\n• 19 and 20 December 2026:\nG5833, G5835, G5837, G5839, G5841, G5843, G5845, G5847, G5849, G5851, G5853, G5855 and G5867\n\nTickets are available for purchase through the 12306 official website (or mobile app; appointed travel agents (Click here); or at Hong Kong West Kowloon Station.\n\nFor train schedules, please refer to the 12306 official website or mobile app, or the High Speed Rail website or mobile app.",
+                "CONTENT_CN": "運輸署接獲港鐵公司通知，配合客運需求，高速鐵路將加開以下臨時列車車次：\n\n由香港西九龍站前往福田站\n\n•12月19日及20日：\nG5834、G5836、G5838、G5840、G5842、G5844、G5846、G5848、G5850、G5852、G5854、G5856及G5868\n\n由福田站前往香港西九龍站\n\n•12月19日及20日：\nG5833、G5835、G5837、G5839、G5841、G5843、G5845、G5847、G5849、G5851、G5853、G5855及G5867\n\n你可透過12306官方網站或手機應用程式、指定代理或前往香港西九龍站購買列車車票。\n\n有關列車服務詳情，請瀏覽12306官方網站或手機應用程式、高速鐵路網頁及手機應用程式。"
+            }
+        },
+        "district": null,
+        "last_update": "2026-12-15T14:57:26",
+        "last_announcement": "2026-12-14T19:55:00"
+    },
+    "IN-26-02541": {
+        "description": {
+            "INCIDENT_HEADING_EN": "Ferry Incident",
+            "INCIDENT_HEADING_CN": "渡輪事故",
+            "INCIDENT_DETAIL_EN": "Temporary Service Adjustment of Park Island Ferry Services",
+            "INCIDENT_DETAIL_CN": "珀麗灣客運渡輪服務臨時調整",
+            "LOCATION_EN": null,
+            "LOCATION_CN": null,
+            "DISTRICT_EN": null,
+            "DISTRICT_CN": null,
+            "DIRECTION_EN": null,
+            "DIRECTION_CN": null,
+            "NEAR_LANDMARK_EN": null,
+            "NEAR_LANDMARK_CN": null,
+            "BETWEEN_LANDMARK_EN": null,
+            "BETWEEN_LANDMARK_CN": null,
+            "LATITUDE": null,
+            "LONGITUDE": null
+        },
+        "message": {
+            "2026-12-14T20:21:00": {
+                "INCIDENT_STATUS_EN": "UPDATED",
+                "INCIDENT_STATUS_CN": "更新情況",
+                "ID": "151860",
+                "CONTENT_EN": "The following ferry services are temporarily adjusted on 15 December 2026:\n\nPark Island Transport Company Limited\n\n'Ma Wan - Central' Route:\n- Ma Wan to Central: Sailings departing at 5:00 p.m. and 7:30 p.m. are replaced by bus services (Route NR338S)\n- Central to Ma Wan: Sailings departing at 5:30 p.m. and 8:00 p.m. are replaced by bus services (Route NR338S)\n\n'Ma Wan - Tsuen Wan' Route:\n- Ma Wan to Tsuen Wan: Sailing at 8:10 a.m. is cancelled\n- Tsuen Wan to Ma Wan: Sailing at 8:30 a.m. is cancelled.",
+                "CONTENT_CN": "以下渡輪服務於2026年12⽉15⽇作出臨時調整：\n\n珀麗灣客運有限公司\n\n「⾺灣-中環」航線：\n-⾺灣⾄中環：下午5時及下午7時30分開出的班次由巴⼠服務(路線NR338S)代替營運\n-中環⾄⾺灣：下午5時30分及下午8時開出的班次由巴⼠服務(路線NR338S)代替營運\n\n「⾺灣-荃灣」航線：\n-⾺灣⾄荃灣：取消上午8時10分開出的班次\n-荃灣⾄⾺灣：取消上午8時30分開出的班次。"
+            }
+        },
+        "district": null,
+        "last_update": "2026-12-15T14:57:26",
+        "last_announcement": "2026-12-14T20:21:00"
     }
 }
