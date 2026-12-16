@@ -1,82 +1,4 @@
 {
-    "IN-26-09144": {
-        "description": {
-            "INCIDENT_HEADING_EN": "Ferry Incident",
-            "INCIDENT_HEADING_CN": "渡輪事故",
-            "INCIDENT_DETAIL_EN": "vessel breakdown",
-            "INCIDENT_DETAIL_CN": "機件故障",
-            "LOCATION_EN": null,
-            "LOCATION_CN": null,
-            "DISTRICT_EN": null,
-            "DISTRICT_CN": null,
-            "DIRECTION_EN": null,
-            "DIRECTION_CN": null,
-            "NEAR_LANDMARK_EN": null,
-            "NEAR_LANDMARK_CN": null,
-            "BETWEEN_LANDMARK_EN": null,
-            "BETWEEN_LANDMARK_CN": null,
-            "LATITUDE": null,
-            "LONGITUDE": null
-        },
-        "message": {
-            "2026-12-13T08:16:00": {
-                "INCIDENT_STATUS_EN": "UPDATED",
-                "INCIDENT_STATUS_CN": "更新情況",
-                "ID": "151765",
-                "CONTENT_EN": "Transport Department has received notification, the following ferry service(s) will be or have been resumed: Fortune Ferry Company Limited -Central to Hung Hom : resumes at 08:30 am -Hung Hom to Central : resumes at 08:10 am",
-                "CONTENT_CN": "運輸署接獲通知，以下渡輪服務將會或已經恢復服務: 富裕小輪有限公司 -中環至紅磡:上午08時30分恢復 -紅磡至中環:上午08時10分恢復"
-            },
-            "2026-12-13T09:20:00": {
-                "INCIDENT_STATUS_EN": "UPDATED",
-                "INCIDENT_STATUS_CN": "更新情況",
-                "ID": "151770",
-                "CONTENT_EN": "Transport Department has received notification, due to vessel breakdown, the following ferry services have been suspended.\nFortune Ferry Company Limited\nHung Hom to Central: suspended from 08:10 am onwards\nCentral to Hung Hom: suspended from 08:30 am onwards.",
-                "CONTENT_CN": "運輸署接獲通知，因機件故障，以下渡輪服務已經暫停服務。\n富裕小輪有限公司\n紅磡至中環方向:上午0810起暫停服務\n中環至紅磡方向:上午0830起暫停服務。"
-            },
-            "2026-12-13T09:40:00": {
-                "INCIDENT_STATUS_EN": "UPDATED",
-                "INCIDENT_STATUS_CN": "更新情況",
-                "ID": "151771",
-                "CONTENT_EN": "Transport Department has received notification, the following ferry services will be resumed:\nFortune Ferry Company Limited\n-Central to Hung Hom : resumes at 09:50 am\n-Hung Hom to Central : resumes at 09:30 am.",
-                "CONTENT_CN": "運輸署接獲通知，以下渡輪服務將會恢復服務:\n富裕小輪有限公司\n-中環至紅磡:上午09時50分恢復\n-紅磡至中環:上午09時30分恢復。"
-            }
-        },
-        "district": null,
-        "last_update": "2026-12-13T13:57:30",
-        "last_announcement": "2026-12-13T09:40:00"
-    },
-    "IN-26-09147": {
-        "description": {
-            "INCIDENT_HEADING_EN": "Rainstorm Incident",
-            "INCIDENT_HEADING_CN": "暴雨事故",
-            "INCIDENT_DETAIL_EN": "Amber Rainstorm Warning Signal",
-            "INCIDENT_DETAIL_CN": "黃色暴雨警告信號",
-            "LOCATION_EN": null,
-            "LOCATION_CN": null,
-            "DISTRICT_EN": null,
-            "DISTRICT_CN": null,
-            "DIRECTION_EN": null,
-            "DIRECTION_CN": null,
-            "NEAR_LANDMARK_EN": null,
-            "NEAR_LANDMARK_CN": null,
-            "BETWEEN_LANDMARK_EN": null,
-            "BETWEEN_LANDMARK_CN": null,
-            "LATITUDE": null,
-            "LONGITUDE": null
-        },
-        "message": {
-            "2026-12-13T09:50:00": {
-                "INCIDENT_STATUS_EN": "NEW",
-                "INCIDENT_STATUS_CN": "最新情況",
-                "ID": "151773",
-                "CONTENT_EN": "Amber Rainstorm Warning Signal is in force. Due to wet weather and slippery roads, Transport Department appeals motorists and the commuters to: i. plan the journey in advance; ii. allow more traveling time; iii. drive with extra care and patience; and iv. take heed of traffic situation particularly at busy junctions with obstructive views.",
-                "CONTENT_CN": "黃色暴雨警告信號現已生效，天雨路滑，運輸署呼籲駕駛人士及乘客須: i.提早計劃行程路線； ii.預留充裕時間出門； iii.小心駕駛及保持忍讓；及 iv.留意交通情況，特别在視線受阻的繁忙路口。"
-            }
-        },
-        "district": null,
-        "last_update": "2026-12-13T13:57:30",
-        "last_announcement": "2026-12-13T09:50:00"
-    },
     "IN-26-08741": {
         "description": {
             "INCIDENT_HEADING_EN": "Road Incident",
@@ -167,10 +89,81 @@
                 "ID": "151860",
                 "CONTENT_EN": "The following ferry services are temporarily adjusted on 15 December 2026:\n\nPark Island Transport Company Limited\n\n'Ma Wan - Central' Route:\n- Ma Wan to Central: Sailings departing at 5:00 p.m. and 7:30 p.m. are replaced by bus services (Route NR338S)\n- Central to Ma Wan: Sailings departing at 5:30 p.m. and 8:00 p.m. are replaced by bus services (Route NR338S)\n\n'Ma Wan - Tsuen Wan' Route:\n- Ma Wan to Tsuen Wan: Sailing at 8:10 a.m. is cancelled\n- Tsuen Wan to Ma Wan: Sailing at 8:30 a.m. is cancelled.",
                 "CONTENT_CN": "以下渡輪服務於2026年12⽉15⽇作出臨時調整：\n\n珀麗灣客運有限公司\n\n「⾺灣-中環」航線：\n-⾺灣⾄中環：下午5時及下午7時30分開出的班次由巴⼠服務(路線NR338S)代替營運\n-中環⾄⾺灣：下午5時30分及下午8時開出的班次由巴⼠服務(路線NR338S)代替營運\n\n「⾺灣-荃灣」航線：\n-⾺灣⾄荃灣：取消上午8時10分開出的班次\n-荃灣⾄⾺灣：取消上午8時30分開出的班次。"
+            },
+            "2026-12-16T20:30:00": {
+                "INCIDENT_STATUS_EN": "UPDATED",
+                "INCIDENT_STATUS_CN": "更新情況",
+                "ID": "151987",
+                "CONTENT_EN": "The following ferry services are temporarily adjusted on 17 December 2026: Park Island Transport Company Limited 'Ma Wan - Central' Route: - Ma Wan to Central: Sailings departing at 5:00 p.m. and 7:30 p.m. are replaced by bus services (Route NR338S) - Central to Ma Wan: Sailings departing at 5:30 p.m. and 8:00 p.m. are replaced by bus services (Route NR338S) 'Ma Wan - Tsuen Wan' Route: - Ma Wan to Tsuen Wan: Sailing at 8:10 a.m. is cancelled - Tsuen Wan to Ma Wan: Sailing at 8:30 a.m. is cancelled",
+                "CONTENT_CN": "以下渡輪服務於2026年12⽉17⽇作出臨時調整： 珀麗灣客運有限公司 「⾺灣-中環」航線： -⾺灣⾄中環：下午5時及下午7時30分開出的班次由巴⼠服務(路線NR338S)代替營運 -中環⾄⾺灣：下午5時30分及下午8時開出的班次由巴⼠服務(路線NR338S)代替營運 「⾺灣-荃灣」航線： -⾺灣⾄荃灣：取消上午8時10分開出的班次 -荃灣⾄⾺灣：取消上午8時30分開出的班次"
             }
         },
         "district": null,
-        "last_update": "2026-12-15T14:57:26",
-        "last_announcement": "2026-12-14T20:21:00"
+        "last_update": "2026-12-16T21:50:42",
+        "last_announcement": "2026-12-16T20:30:00"
+    },
+    "IN-26-09227": {
+        "description": {
+            "INCIDENT_HEADING_EN": "Other Incident",
+            "INCIDENT_HEADING_CN": "其他事故",
+            "INCIDENT_DETAIL_EN": "Busy Traffic at the vehicle clearance plaza (HK bound) of the HZMB Zhuhai Port",
+            "INCIDENT_DETAIL_CN": "港珠澳大橋珠海口岸(往香港方向)的車輛通關廣場現時非常繁忙",
+            "LOCATION_EN": null,
+            "LOCATION_CN": null,
+            "DISTRICT_EN": null,
+            "DISTRICT_CN": null,
+            "DIRECTION_EN": null,
+            "DIRECTION_CN": null,
+            "NEAR_LANDMARK_EN": null,
+            "NEAR_LANDMARK_CN": null,
+            "BETWEEN_LANDMARK_EN": null,
+            "BETWEEN_LANDMARK_CN": null,
+            "LATITUDE": null,
+            "LONGITUDE": null
+        },
+        "message": {
+            "2026-12-16T16:30:00": {
+                "INCIDENT_STATUS_EN": "NEW",
+                "INCIDENT_STATUS_CN": "最新情況",
+                "ID": "151953",
+                "CONTENT_EN": "Busy Traffic at the vehicle clearance plaza (HK bound) of the HZMB Zhuhai Port\n\nAs per update from Zhuhai side, the vehicle clearance plaza (Hong Kong bound) of the HZMB Zhuhai Port is very busy now. Members of the public who plan to drive their private carsback to Hong Kong via HZMB are advised to plan ahead their journeys, reserve sufficient commuting time, and be patient while queueing. The public can check the real time situation of the vehicle clearance plaza of HZMB Zhuhai Port through the WeChat officialaccounts \"hzmbzhport\" or \"zhuhaifabu\" (traffic-info.gzazhka.com:5015/#/) (Chinese only) before starting their journeys. Alternatively, the public could consider taking Gold Bus back to Hong Kong.",
+                "CONTENT_CN": "港珠澳大橋珠海口岸(往香港方向)的車輛通關廣場現時非常繁忙\n\n根據珠海方的資訊，港珠澳大橋珠海口岸(往香港方向)的車輛通關廣場現時非常繁忙，計劃駕駛私家車經大橋返港的市民請妥善規劃行程，預留充裕交通時間，同時在輪候時保持忍讓。市民可於開始行程前透過「港珠澳大橋珠海口岸」或「珠海發布」微信公眾號內的「大橋口岸實時通關」服務(或前往https://traffic-info.gzazhka.com:5015/#/)，查詢大橋珠海口岸的車輛實時通關情況。此外，市民亦可考慮乘搭金巴返港。"
+            }
+        },
+        "district": null,
+        "last_update": "2026-12-16T21:50:42",
+        "last_announcement": "2026-12-16T16:30:00"
+    },
+    "IN-26-09242": {
+        "description": {
+            "INCIDENT_HEADING_EN": "Other Incident",
+            "INCIDENT_HEADING_CN": "其他事故",
+            "INCIDENT_DETAIL_EN": "Temporary Traffic and Transport Arrangements on San Tin Highway and Fanling Highway, Yuen Long",
+            "INCIDENT_DETAIL_CN": "元朗新田公路及粉嶺公路臨時交通及運輸安排",
+            "LOCATION_EN": null,
+            "LOCATION_CN": null,
+            "DISTRICT_EN": null,
+            "DISTRICT_CN": null,
+            "DIRECTION_EN": null,
+            "DIRECTION_CN": null,
+            "NEAR_LANDMARK_EN": null,
+            "NEAR_LANDMARK_CN": null,
+            "BETWEEN_LANDMARK_EN": null,
+            "BETWEEN_LANDMARK_CN": null,
+            "LATITUDE": null,
+            "LONGITUDE": null
+        },
+        "message": {
+            "2026-12-16T20:50:00": {
+                "INCIDENT_STATUS_EN": "NEW",
+                "INCIDENT_STATUS_CN": "最新情況",
+                "ID": "151989",
+                "CONTENT_EN": "Temporary Traffic and Transport Arrangements on San Tin Highway and Fanling Highway, Yuen Long\n\nTo facilitate the road works for Kwu Tung North New Development Area, the following temporary road closure arrangements will be implemented for the section of Fanling Highway between San Tin Interchange and Tai Tau Leng roundabout:\n\n(i) Closure of eastbound carriageway from 00:30am to 05:30am on 19 December (Saturday); and\n(ii) Closure of westbound carriageway from 00:30am to 05:30am on 20 December (Sunday).\n\nAffected motorists will be diverted via Castle Peak Road, Kwu Tung Road and Fan Kam Road. Motorists should pay attention to the signs for traffic diversions on site and drive with care. Please refer to the Traffic Notice for details of the temporary traffic arrangement.",
+                "CONTENT_CN": "元朗新田公路及粉嶺公路臨時交通及運輸安排\n\n為配合古洞北新發展區的道路工程，新田交匯處至大頭嶺迴旋處的一段粉嶺公路將實施下列臨時道路封閉安排:\n\n(i)2026年12月19日（星期六）凌晨零時30分至早上5時30分東行車路封閉；及\n(ii)2026年12月20日（星期日）凌晨零時30分至早上5時30分西行車路封閉。\n\n受影響的駕駛人士將改經青山公路、古洞路及粉錦公路。駕駛人士請留意現場交通改道標誌及小心駕駛。有關臨時交通安排，請參閲交通通告。"
+            }
+        },
+        "district": null,
+        "last_update": "2026-12-16T21:50:42",
+        "last_announcement": "2026-12-16T20:50:00"
     }
 }
