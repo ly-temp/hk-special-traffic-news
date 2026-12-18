@@ -1,36 +1,4 @@
 {
-    "IN-26-09184": {
-        "description": {
-            "INCIDENT_HEADING_EN": "High Rail Incident",
-            "INCIDENT_HEADING_CN": "高鐵事故",
-            "INCIDENT_DETAIL_EN": "High Speed Rail adds temporary train trips",
-            "INCIDENT_DETAIL_CN": "高速鐵路加開臨時列車服務",
-            "LOCATION_EN": null,
-            "LOCATION_CN": null,
-            "DISTRICT_EN": null,
-            "DISTRICT_CN": null,
-            "DIRECTION_EN": null,
-            "DIRECTION_CN": null,
-            "NEAR_LANDMARK_EN": null,
-            "NEAR_LANDMARK_CN": null,
-            "BETWEEN_LANDMARK_EN": null,
-            "BETWEEN_LANDMARK_CN": null,
-            "LATITUDE": null,
-            "LONGITUDE": null
-        },
-        "message": {
-            "2026-12-14T19:55:00": {
-                "INCIDENT_STATUS_EN": "NEW",
-                "INCIDENT_STATUS_CN": "最新情況",
-                "ID": "151858",
-                "CONTENT_EN": "Transport Department has received notification from MTR Corporation Limited that, in response to the demand, the High Speed Rail will add the following temporary train trips:\n\nFrom Hong Kong West Kowloon Station to Futian Station\n\n• 19 and 20 December 2026:\nG5834, G5836, G5838, G5840, G5842, G5844, G5846, G5848, G5850, G5852, G5854, G5856 and G5868\n\nFrom Futian Station to Hong Kong West Kowloon Station\n\n• 19 and 20 December 2026:\nG5833, G5835, G5837, G5839, G5841, G5843, G5845, G5847, G5849, G5851, G5853, G5855 and G5867\n\nTickets are available for purchase through the 12306 official website (or mobile app; appointed travel agents (Click here); or at Hong Kong West Kowloon Station.\n\nFor train schedules, please refer to the 12306 official website or mobile app, or the High Speed Rail website or mobile app.",
-                "CONTENT_CN": "運輸署接獲港鐵公司通知，配合客運需求，高速鐵路將加開以下臨時列車車次：\n\n由香港西九龍站前往福田站\n\n•12月19日及20日：\nG5834、G5836、G5838、G5840、G5842、G5844、G5846、G5848、G5850、G5852、G5854、G5856及G5868\n\n由福田站前往香港西九龍站\n\n•12月19日及20日：\nG5833、G5835、G5837、G5839、G5841、G5843、G5845、G5847、G5849、G5851、G5853、G5855及G5867\n\n你可透過12306官方網站或手機應用程式、指定代理或前往香港西九龍站購買列車車票。\n\n有關列車服務詳情，請瀏覽12306官方網站或手機應用程式、高速鐵路網頁及手機應用程式。"
-            }
-        },
-        "district": null,
-        "last_update": "2026-12-15T14:57:26",
-        "last_announcement": "2026-12-14T19:55:00"
-    },
     "IN-26-02541": {
         "description": {
             "INCIDENT_HEADING_EN": "Ferry Incident",
