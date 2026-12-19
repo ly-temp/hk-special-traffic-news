@@ -172,5 +172,37 @@
         "district": null,
         "last_update": "2026-12-18T23:15:18",
         "last_announcement": "2026-12-18T21:25:00"
+    },
+    "IN-26-09327": {
+        "description": {
+            "INCIDENT_HEADING_EN": "Other Incident",
+            "INCIDENT_HEADING_CN": "其他事故",
+            "INCIDENT_DETAIL_EN": "Train service enhancement during Winter Solstice, Christmas and New Year",
+            "INCIDENT_DETAIL_CN": "冬至、聖誕及新年期間加強服務",
+            "LOCATION_EN": null,
+            "LOCATION_CN": null,
+            "DISTRICT_EN": null,
+            "DISTRICT_CN": null,
+            "DIRECTION_EN": null,
+            "DIRECTION_CN": null,
+            "NEAR_LANDMARK_EN": null,
+            "NEAR_LANDMARK_CN": null,
+            "BETWEEN_LANDMARK_EN": null,
+            "BETWEEN_LANDMARK_CN": null,
+            "LATITUDE": null,
+            "LONGITUDE": null
+        },
+        "message": {
+            "2026-12-19T15:11:00": {
+                "INCIDENT_STATUS_EN": "NEW",
+                "INCIDENT_STATUS_CN": "最新情況",
+                "ID": "152166",
+                "CONTENT_EN": "To make passenger's travel easier during the festive season, the train service will be enhanced on most lines during different periods from now until 3 January. Winter Solstice (22 December) Enhanced train frequency during specific periods: all local lines (except Airport Express and Disneyland Resort Line) Christmas Eve (24 December) Enhanced train frequency during specific periods: all local lines (except Airport Express and Disneyland Resort Line) Overnight train service: all local lines (except Airport Express, Disneyland Resort Line and East Rail Line to/from Lo Wu and Lok Ma Chau) and 7 Light Rail routes Extended bus service hours: MTR Bus routes 506, K51 and K54A New Year's Eve (31 December) ​ Enhanced train frequency during specific periods: all local lines (except Airport Express and Disneyland Resort Line) Overnight train service: all local lines (except Airport Express, Disneyland Resort Line and East Rail Line to/from Lo Wu and Lok Ma Chau) and 7 Light Rail routes Extended service hours: East Rail Line to/from Lo Wu, Disneyland Resort Line, MTR Bus routes 506, K51 and K54A Airport Express special arrangements: 23 - 25 December: the first train will depart from Hong Kong Station at 5:35am 24 December: the last train will depart from AsiaWorld-Expo Station at 2:00am the following day 27 December and 3 January: the last train will depart from AsiaWorld-Expo Station at 1:00am the following day",
+                "CONTENT_CN": "為方便乘客外出歡度佳節，即日至1月3日期間，多條本地鐵路綫於不同時段加強列車服務。 冬至（12月22日）​ 指定時段加密班次：本地鐵路綫（不包括機場快綫及迪士尼綫） 平安夜（12月24日）​ 指定時段加密班次：本地鐵路綫（不包括機場快綫及迪士尼綫） 通宵行駛：本地鐵路綫（不包括機場快綫、迪士尼綫及東鐵綫往返羅湖及落馬洲站）及7條輕鐵路綫 延長巴士服務時間：3條巴士綫506、K51及K54A 除夕（12月31日）​ 指定時段加密班次：本地鐵路綫（不包括機場快綫及迪士尼綫） 通宵行駛：本地鐵路綫（不包括機場快綫、迪士尼綫及東鐵綫往返羅湖及落馬洲站）及7條輕鐵路綫 延長服務時間：東鐵綫往返羅湖站、迪士尼綫、3條巴士綫506、K51及K54A 機場快綫亦會作出以下特別安排： 12月23至25日：香港站頭班車提前於早上05:35開出 12月24日：博覽館站尾班車延至翌日凌晨02:00開出 12月27日及1月3日：博覽館站尾班車延至翌日凌晨01:00開出"
+            }
+        },
+        "district": null,
+        "last_update": "2026-12-19T15:57:07",
+        "last_announcement": "2026-12-19T15:11:00"
     }
 }
