@@ -367,5 +367,69 @@
         "district": null,
         "last_update": "2026-12-25T16:10:02",
         "last_announcement": "2026-12-25T14:11:00"
+    },
+    "IN-26-09490": {
+        "description": {
+            "INCIDENT_HEADING_EN": "Ferry Incident",
+            "INCIDENT_HEADING_CN": "渡輪事故",
+            "INCIDENT_DETAIL_EN": "Structural / Mechanical Defects or Closure of Access",
+            "INCIDENT_DETAIL_CN": "結構/機械缺陷或關閉",
+            "LOCATION_EN": null,
+            "LOCATION_CN": null,
+            "DISTRICT_EN": null,
+            "DISTRICT_CN": null,
+            "DIRECTION_EN": null,
+            "DIRECTION_CN": null,
+            "NEAR_LANDMARK_EN": null,
+            "NEAR_LANDMARK_CN": null,
+            "BETWEEN_LANDMARK_EN": null,
+            "BETWEEN_LANDMARK_CN": null,
+            "LATITUDE": null,
+            "LONGITUDE": null
+        },
+        "message": {
+            "2026-12-25T17:14:00": {
+                "INCIDENT_STATUS_EN": "NEW",
+                "INCIDENT_STATUS_CN": "最新情況",
+                "ID": "152529",
+                "CONTENT_EN": "Due to mechanical fault of the vessel, the following ferry service will be delayed:\nFortune Ferry Company Limited\n‘Tuen Mun – Tung Chung – Sha Lo Wan – Tai O’ Route:\n- Tuen Mun to Tai O: Sailing originally scheduled at 5:30 p.m. is delayed to 5:50 p.m.",
+                "CONTENT_CN": "因船舶機件故障，以下渡輪服務延誤：\n富裕小輪有限公司\n「屯門-東涌-沙螺灣-大澳」航線：\n-屯門至大澳：原定於下午5時30分開出的航班將延誤至下午5時50分開出。"
+            }
+        },
+        "district": null,
+        "last_update": "2026-12-25T23:43:14",
+        "last_announcement": "2026-12-25T17:14:00"
+    },
+    "IN-26-09493": {
+        "description": {
+            "INCIDENT_HEADING_EN": "Ferry Incident",
+            "INCIDENT_HEADING_CN": "渡輪事故",
+            "INCIDENT_DETAIL_EN": "urgent repair of vessel",
+            "INCIDENT_DETAIL_CN": "船隻緊急維修",
+            "LOCATION_EN": null,
+            "LOCATION_CN": null,
+            "DISTRICT_EN": null,
+            "DISTRICT_CN": null,
+            "DIRECTION_EN": null,
+            "DIRECTION_CN": null,
+            "NEAR_LANDMARK_EN": null,
+            "NEAR_LANDMARK_CN": null,
+            "BETWEEN_LANDMARK_EN": null,
+            "BETWEEN_LANDMARK_CN": null,
+            "LATITUDE": null,
+            "LONGITUDE": null
+        },
+        "message": {
+            "2026-12-25T23:07:00": {
+                "INCIDENT_STATUS_EN": "NEW",
+                "INCIDENT_STATUS_CN": "最新情況",
+                "ID": "152538",
+                "CONTENT_EN": "Due to urgent repair of vessel, the following ferry service(s) are temporarily adjusted: \nSun Ferry Services Company Limited - “Inter-islands” Route \nFrom 26 December 2026 to 28 December 2026 (3 Days) \nChi Ma Wan to Mui Wo / Peng Chau: Sailing at 11:10 a.m. is cancelled.  Sailing originally scheduled from Cheung Chau Pier at 10:50 a.m. will not stop at Chi Ma Wan Pier during the above period.   \n​​​​​ \n3.",
+                "CONTENT_CN": "因船隻緊急維修，以下渡輪服務作出臨時調整： \n新渡輪服務有限公司 -「橫水渡」航線 \n2026年12月26日至28日(共3天) \n取消上午11時10分由芝麻灣開出往梅窩/坪洲的航班。  即原定上午10時50分由長洲碼頭開出之航班，將在以上日子不停靠芝麻灣碼頭。   \n3."
+            }
+        },
+        "district": null,
+        "last_update": "2026-12-25T23:43:14",
+        "last_announcement": "2026-12-25T23:07:00"
     }
 }
