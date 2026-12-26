@@ -463,5 +463,37 @@
         "district": null,
         "last_update": "2026-12-26T04:54:26",
         "last_announcement": "2026-12-26T02:13:00"
+    },
+    "IN-26-09496": {
+        "description": {
+            "INCIDENT_HEADING_EN": "Ferry Incident",
+            "INCIDENT_HEADING_CN": "渡輪事故",
+            "INCIDENT_DETAIL_EN": "vessel mechanical defect",
+            "INCIDENT_DETAIL_CN": "船隻機件故障",
+            "LOCATION_EN": null,
+            "LOCATION_CN": null,
+            "DISTRICT_EN": null,
+            "DISTRICT_CN": null,
+            "DIRECTION_EN": null,
+            "DIRECTION_CN": null,
+            "NEAR_LANDMARK_EN": null,
+            "NEAR_LANDMARK_CN": null,
+            "BETWEEN_LANDMARK_EN": null,
+            "BETWEEN_LANDMARK_CN": null,
+            "LATITUDE": null,
+            "LONGITUDE": null
+        },
+        "message": {
+            "2026-12-26T08:35:00": {
+                "INCIDENT_STATUS_EN": "NEW",
+                "INCIDENT_STATUS_CN": "最新情況",
+                "ID": "152543",
+                "CONTENT_EN": "Due to vessel mechanical defect, the following ferry service is suspended.\nTsui Wah Ferry Service (H. K. ) Limited\n- Tap Mun to Wong Shek: 08:00 am\n- Wong Shek to Tap Mun: 08:30 am\nService resumes normal from Tap Mun to Wong Shek at 9:00 am\n.",
+                "CONTENT_CN": "因船隻機件故障，以下渡輪服務暫停服務。\n翠華船務（香港）有限公司\n-塔門至黃石：上午8：00\n-黃石至塔門：上午8：30\n上午9:00由塔門開出往黃石將恢復正常\n。"
+            }
+        },
+        "district": null,
+        "last_update": "2026-12-26T08:53:17",
+        "last_announcement": "2026-12-26T08:35:00"
     }
 }
