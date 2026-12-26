@@ -1,78 +1,4 @@
 {
-    "IN-26-02541": {
-        "description": {
-            "INCIDENT_HEADING_EN": "Ferry Incident",
-            "INCIDENT_HEADING_CN": "渡輪事故",
-            "INCIDENT_DETAIL_EN": "Temporary Service Adjustment of Park Island Ferry Services",
-            "INCIDENT_DETAIL_CN": "珀麗灣客運渡輪服務臨時調整",
-            "LOCATION_EN": null,
-            "LOCATION_CN": null,
-            "DISTRICT_EN": null,
-            "DISTRICT_CN": null,
-            "DIRECTION_EN": null,
-            "DIRECTION_CN": null,
-            "NEAR_LANDMARK_EN": null,
-            "NEAR_LANDMARK_CN": null,
-            "BETWEEN_LANDMARK_EN": null,
-            "BETWEEN_LANDMARK_CN": null,
-            "LATITUDE": null,
-            "LONGITUDE": null
-        },
-        "message": {
-            "2026-12-14T20:21:00": {
-                "INCIDENT_STATUS_EN": "UPDATED",
-                "INCIDENT_STATUS_CN": "更新情況",
-                "ID": "151860",
-                "CONTENT_EN": "The following ferry services are temporarily adjusted on 15 December 2026:\n\nPark Island Transport Company Limited\n\n'Ma Wan - Central' Route:\n- Ma Wan to Central: Sailings departing at 5:00 p.m. and 7:30 p.m. are replaced by bus services (Route NR338S)\n- Central to Ma Wan: Sailings departing at 5:30 p.m. and 8:00 p.m. are replaced by bus services (Route NR338S)\n\n'Ma Wan - Tsuen Wan' Route:\n- Ma Wan to Tsuen Wan: Sailing at 8:10 a.m. is cancelled\n- Tsuen Wan to Ma Wan: Sailing at 8:30 a.m. is cancelled.",
-                "CONTENT_CN": "以下渡輪服務於2026年12⽉15⽇作出臨時調整：\n\n珀麗灣客運有限公司\n\n「⾺灣-中環」航線：\n-⾺灣⾄中環：下午5時及下午7時30分開出的班次由巴⼠服務(路線NR338S)代替營運\n-中環⾄⾺灣：下午5時30分及下午8時開出的班次由巴⼠服務(路線NR338S)代替營運\n\n「⾺灣-荃灣」航線：\n-⾺灣⾄荃灣：取消上午8時10分開出的班次\n-荃灣⾄⾺灣：取消上午8時30分開出的班次。"
-            },
-            "2026-12-16T20:30:00": {
-                "INCIDENT_STATUS_EN": "UPDATED",
-                "INCIDENT_STATUS_CN": "更新情況",
-                "ID": "151987",
-                "CONTENT_EN": "The following ferry services are temporarily adjusted on 17 December 2026: Park Island Transport Company Limited 'Ma Wan - Central' Route: - Ma Wan to Central: Sailings departing at 5:00 p.m. and 7:30 p.m. are replaced by bus services (Route NR338S) - Central to Ma Wan: Sailings departing at 5:30 p.m. and 8:00 p.m. are replaced by bus services (Route NR338S) 'Ma Wan - Tsuen Wan' Route: - Ma Wan to Tsuen Wan: Sailing at 8:10 a.m. is cancelled - Tsuen Wan to Ma Wan: Sailing at 8:30 a.m. is cancelled",
-                "CONTENT_CN": "以下渡輪服務於2026年12⽉17⽇作出臨時調整： 珀麗灣客運有限公司 「⾺灣-中環」航線： -⾺灣⾄中環：下午5時及下午7時30分開出的班次由巴⼠服務(路線NR338S)代替營運 -中環⾄⾺灣：下午5時30分及下午8時開出的班次由巴⼠服務(路線NR338S)代替營運 「⾺灣-荃灣」航線： -⾺灣⾄荃灣：取消上午8時10分開出的班次 -荃灣⾄⾺灣：取消上午8時30分開出的班次"
-            },
-            "2026-12-17T20:29:00": {
-                "INCIDENT_STATUS_EN": "UPDATED",
-                "INCIDENT_STATUS_CN": "更新情況",
-                "ID": "152061",
-                "CONTENT_EN": "The following ferry services are temporarily adjusted on 18 December 2026: Park Island Transport Company Limited 'Ma Wan - Central' Route: - Ma Wan to Central: Sailings departing at 5:00 p.m. and 7:30 p.m. are replaced by bus services (Route NR338S) - Central to Ma Wan: Sailings departing at 5:30 p.m. and 8:00 p.m. are replaced by bus services (Route NR338S) 'Ma Wan - Tsuen Wan' Route: - Ma Wan to Tsuen Wan: Sailing at 8:10 a.m. is cancelled - Tsuen Wan to Ma Wan: Sailing at 8:30 a.m. is cancelled",
-                "CONTENT_CN": "以下渡輪服務於2026年12⽉18⽇作出臨時調整： 珀麗灣客運有限公司 「⾺灣-中環」航線： -⾺灣⾄中環：下午5時及下午7時30分開出的班次由巴⼠服務(路線NR338S)代替營運 -中環⾄⾺灣：下午5時30分及下午8時開出的班次由巴⼠服務(路線NR338S)代替營運 「⾺灣-荃灣」航線： -⾺灣⾄荃灣：取消上午8時10分開出的班次 -荃灣⾄⾺灣：取消上午8時30分開出的班次"
-            },
-            "2026-12-20T19:12:00": {
-                "INCIDENT_STATUS_EN": "UPDATED",
-                "INCIDENT_STATUS_CN": "更新情況",
-                "ID": "152212",
-                "CONTENT_EN": "The following ferry services are temporarily adjusted on 21 December 2026: Park Island Transport Company Limited 'Ma Wan - Central' Route: - Ma Wan to Central: Sailings departing at 5:00 p.m. and 7:30 p.m. are replaced by bus services (Route NR338S) - Central to Ma Wan: Sailings departing at 5:30 p.m. and 8:00 p.m. are replaced by bus services (Route NR338S) 'Ma Wan - Tsuen Wan' Route: - Ma Wan to Tsuen Wan: Sailing at 8:10 a.m. is cancelled - Tsuen Wan to Ma Wan: Sailing at 8:30 a.m. is cancelled",
-                "CONTENT_CN": "以下渡輪服務於2026年12⽉21⽇作出臨時調整： 珀麗灣客運有限公司 「⾺灣-中環」航線： -⾺灣⾄中環：下午5時及下午7時30分開出的班次由巴⼠服務(路線NR338S)代替營運 -中環⾄⾺灣：下午5時30分及下午8時開出的班次由巴⼠服務(路線NR338S)代替營運 「⾺灣-荃灣」航線： -⾺灣⾄荃灣：取消上午8時10分開出的班次 -荃灣⾄⾺灣：取消上午8時30分開出的班次"
-            },
-            "2026-12-21T21:06:00": {
-                "INCIDENT_STATUS_EN": "UPDATED",
-                "INCIDENT_STATUS_CN": "更新情況",
-                "ID": "152297",
-                "CONTENT_EN": "The following ferry services are temporarily adjusted on 22 December 2026: Park Island Transport Company Limited 'Ma Wan - Central' Route: - Ma Wan to Central: Sailings departing at 5:00 p.m. and 7:30 p.m. are replaced by bus services (Route NR338S) - Central to Ma Wan: Sailings departing at 5:30 p.m. and 8:00 p.m. are replaced by bus services (Route NR338S) 'Ma Wan - Tsuen Wan' Route: - Ma Wan to Tsuen Wan: Sailing at 8:10 a.m. is cancelled - Tsuen Wan to Ma Wan: Sailing at 8:30 a.m. is cancelled",
-                "CONTENT_CN": "以下渡輪服務於2026年12⽉22⽇作出臨時調整： 珀麗灣客運有限公司 「⾺灣-中環」航線： -⾺灣⾄中環：下午5時及下午7時30分開出的班次由巴⼠服務(路線NR338S)代替營運 -中環⾄⾺灣：下午5時30分及下午8時開出的班次由巴⼠服務(路線NR338S)代替營運 「⾺灣-荃灣」航線： -⾺灣⾄荃灣：取消上午8時10分開出的班次 -荃灣⾄⾺灣：取消上午8時30分開出的班次"
-            },
-            "2026-12-22T21:05:00": {
-                "INCIDENT_STATUS_EN": "UPDATED",
-                "INCIDENT_STATUS_CN": "更新情況",
-                "ID": "152380",
-                "CONTENT_EN": "The following ferry services are temporarily adjusted on 23 December 2026:\nPark Island Transport Company Limited\n\n'Ma Wan - Central' Route:\n- Ma Wan to Central: Sailings departing at 5:00 p.m. and 7:30 p.m. are replaced by bus services (Route NR338S)\n- Central to Ma Wan: Sailings departing at 5:30 p.m. and 8:00 p.m. are replaced by bus services (Route NR338S)\n\n'Ma Wan - Tsuen Wan' Route:\n- Ma Wan to Tsuen Wan: Sailing at 8:10 a.m. is cancelled\n- Tsuen Wan to Ma Wan: Sailing at 8:30 a.m. is cancelled.",
-                "CONTENT_CN": "以下渡輪服務於2026年12⽉23⽇作出臨時調整：\n珀麗灣客運有限公司\n\n「⾺灣-中環」航線：\n-⾺灣⾄中環：下午5時及下午7時30分開出的班次由巴⼠服務(路線NR338S)代替營運\n-中環⾄⾺灣：下午5時30分及下午8時開出的班次由巴⼠服務(路線NR338S)代替營運\n\n「⾺灣-荃灣」航線：\n-⾺灣⾄荃灣：取消上午8時10分開出的班次\n-荃灣⾄⾺灣：取消上午8時30分開出的班次。"
-            },
-            "2026-12-23T21:05:00": {
-                "INCIDENT_STATUS_EN": "UPDATED",
-                "INCIDENT_STATUS_CN": "更新情況",
-                "ID": "152456",
-                "CONTENT_EN": "The following ferry services are temporarily adjusted on 24 December 2026: Park Island Transport Company Limited 'Ma Wan - Central' Route: - Ma Wan to Central: Sailings departing at 5:00 p.m. and 7:30 p.m. are replaced by bus services (Route NR338S) - Central to Ma Wan: Sailings departing at 5:30 p.m. and 8:00 p.m. are replaced by bus services (Route NR338S) 'Ma Wan - Tsuen Wan' Route: - Ma Wan to Tsuen Wan: Sailing at 8:10 a.m. is cancelled - Tsuen Wan to Ma Wan: Sailing at 8:30 a.m. is cancelled",
-                "CONTENT_CN": "以下渡輪服務於2026年12⽉24⽇作出臨時調整： 珀麗灣客運有限公司 「⾺灣-中環」航線： -⾺灣⾄中環：下午5時及下午7時30分開出的班次由巴⼠服務(路線NR338S)代替營運 -中環⾄⾺灣：下午5時30分及下午8時開出的班次由巴⼠服務(路線NR338S)代替營運 「⾺灣-荃灣」航線： -⾺灣⾄荃灣：取消上午8時10分開出的班次 -荃灣⾄⾺灣：取消上午8時30分開出的班次"
-            }
-        },
-        "district": null,
-        "last_update": "2026-12-24T01:37:09",
-        "last_announcement": "2026-12-23T21:05:00"
-    },
     "IN-26-09327": {
         "description": {
             "INCIDENT_HEADING_EN": "Other Incident",
@@ -111,38 +37,6 @@
         "district": null,
         "last_update": "2026-12-25T09:45:34",
         "last_announcement": "2026-12-25T06:45:00"
-    },
-    "IN-26-09457": {
-        "description": {
-            "INCIDENT_HEADING_EN": "Ferry Incident",
-            "INCIDENT_HEADING_CN": "渡輪事故",
-            "INCIDENT_DETAIL_EN": "vessel mechanical defects",
-            "INCIDENT_DETAIL_CN": "船隻機件故障",
-            "LOCATION_EN": null,
-            "LOCATION_CN": null,
-            "DISTRICT_EN": null,
-            "DISTRICT_CN": null,
-            "DIRECTION_EN": null,
-            "DIRECTION_CN": null,
-            "NEAR_LANDMARK_EN": null,
-            "NEAR_LANDMARK_CN": null,
-            "BETWEEN_LANDMARK_EN": null,
-            "BETWEEN_LANDMARK_CN": null,
-            "LATITUDE": null,
-            "LONGITUDE": null
-        },
-        "message": {
-            "2026-12-23T21:00:00": {
-                "INCIDENT_STATUS_EN": "NEW",
-                "INCIDENT_STATUS_CN": "最新情況",
-                "ID": "152455",
-                "CONTENT_EN": "Due to vessel mechanical defects, the following Inner Harbour ferry services are suspended.\nThe last sailings are:\nCoral Sea Ferry Service Company Limited\n-Sai Wan Ho to Kwun Tong : suspended at 09:03 pm ;\n-Kwun Tong to Sai Wan Ho : suspended at 09:18 pm ;\n.",
-                "CONTENT_CN": "因船隻機件故障，以下港內渡輪服務會停航。\n尾班船如下：\n珊瑚海船務有限公司\n-西灣河至觀塘:下午09時03分暫停;\n-觀塘至西灣河:下午09時18分暫停;\n。"
-            }
-        },
-        "district": null,
-        "last_update": "2026-12-24T01:37:09",
-        "last_announcement": "2026-12-23T21:00:00"
     },
     "IN-26-09184": {
         "description": {
@@ -541,5 +435,37 @@
         "district": null,
         "last_update": "2026-12-26T14:55:31",
         "last_announcement": "2026-12-26T13:20:00"
+    },
+    "IN-26-09504": {
+        "description": {
+            "INCIDENT_HEADING_EN": "Highwind Incident",
+            "INCIDENT_HEADING_CN": "強風管理",
+            "INCIDENT_DETAIL_EN": "Strong Wind",
+            "INCIDENT_DETAIL_CN": "強風",
+            "LOCATION_EN": null,
+            "LOCATION_CN": null,
+            "DISTRICT_EN": null,
+            "DISTRICT_CN": null,
+            "DIRECTION_EN": null,
+            "DIRECTION_CN": null,
+            "NEAR_LANDMARK_EN": null,
+            "NEAR_LANDMARK_CN": null,
+            "BETWEEN_LANDMARK_EN": null,
+            "BETWEEN_LANDMARK_CN": null,
+            "LATITUDE": null,
+            "LONGITUDE": null
+        },
+        "message": {
+            "2026-12-27T00:38:00": {
+                "INCIDENT_STATUS_EN": "NEW",
+                "INCIDENT_STATUS_CN": "最新情況",
+                "ID": "152560",
+                "CONTENT_EN": "Lantau Link: Due to strong wind, the following temporary traffic measure is implemented on Lantau Link: The speed limit of Lantau Link is reduced to 50km/h. Members of the public are advised to watch out for the latest traffic news through radio and television broadcasts, and for the traffic signs on site.",
+                "CONTENT_CN": "青嶼幹線： 由於強風關係，青嶼幹線已實施下列臨時交通措施： 青嶼幹線的車速限制降至每小時50 公里。 市民請留意電台/電視廣播的最新交通消息，以及現場的交通標誌。"
+            }
+        },
+        "district": null,
+        "last_update": "2026-12-27T02:44:03",
+        "last_announcement": "2026-12-27T00:38:00"
     }
 }
