@@ -39,11 +39,18 @@
                 "ID": "152592",
                 "CONTENT_EN": "To make passenger's travel easier during the festive season, the train service will be enhanced on most lines during different periods from now until 3 January 2027.\n\nNew Year's Eve (31 December 2026) ​\nEnhanced train frequency during specific periods: all local lines (except Airport Express and Disneyland Resort Line)\nOvernight train service: all local lines (except Airport Express, Disneyland Resort Line and East Rail Line to/from Lo Wu and Lok Ma Chau) and 7 Light Rail routes\nExtended service hours: East Rail Line to/from Lo Wu, Disneyland Resort Line, MTR Bus routes 506, K51 and K54A\n\nAirport Express special arrangements:\n3 January 2027: the last train will depart from AsiaWorld-Expo Station at 1:00am the following day.",
                 "CONTENT_CN": "為方便乘客外出歡度佳節，即日至2027年1月3日期間，多條本地鐵路綫於不同時段加強列車服務。\n\n除夕（2026年12月31日）​\n指定時段加密班次：本地鐵路綫（不包括機場快綫及迪士尼綫）\n通宵行駛：本地鐵路綫（不包括機場快綫、迪士尼綫及東鐵綫往返羅湖及落馬洲站）及7條輕鐵路綫\n延長服務時間：東鐵綫往返羅湖站、迪士尼綫、3條巴士綫506、K51及K54A\n\n機場快綫亦會作出以下特別安排：\n2027年1月3日：博覽館站尾班車延至翌日凌晨01:00開出。"
+            },
+            "2026-12-28T15:55:00": {
+                "INCIDENT_STATUS_EN": "UPDATED",
+                "INCIDENT_STATUS_CN": "更新情況",
+                "ID": "152622",
+                "CONTENT_EN": "To make your travel easier during the festive season, the train service will be enhanced on most lines during different periods from now until 3 January. New Year's Eve (31 December) ​ • Enhanced train frequency during specific periods: all local lines (except Airport Express and Disneyland Resort Line) • Overnight train service: all local lines (except Airport Express, Disneyland Resort Line and East Rail Line to/from Lo Wu and Lok Ma Chau) and 7 Light Rail routes • Extended service hours: East Rail Line to/from Lo Wu, Disneyland Resort Line, MTR Bus routes 506, K51 and K54A Airport Express special arrangements: • 3 January: the last train will depart from AsiaWorld-Expo Station at 1:00am the following day For more information, please refer to MTRCL website.",
+                "CONTENT_CN": "為方便大家外出歡度佳節，即日至1月3日期間，多條本地鐵路綫於不同時段加強列車服務。 除夕（12月31日）​ •指定時段加密班次：本地鐵路綫（不包括機場快綫及迪士尼綫） •通宵行駛：本地鐵路綫（不包括機場快綫、迪士尼綫及東鐵綫往返羅湖及落馬洲站）及7條輕鐵路綫 •延長服務時間：東鐵綫往返羅湖站、迪士尼綫、3條巴士綫506、K51及K54A 機場快綫亦會作出以下特別安排： •1月3日：博覽館站尾班車延至翌日凌晨01:00開出 詳情請參閱港鐵公司網頁。"
             }
         },
         "district": null,
-        "last_update": "2026-12-28T07:10:24",
-        "last_announcement": "2026-12-28T06:35:00"
+        "last_update": "2026-12-28T18:33:46",
+        "last_announcement": "2026-12-28T15:55:00"
     },
     "IN-26-09478": {
         "description": {
@@ -83,38 +90,6 @@
         "district": null,
         "last_update": "2026-12-27T15:51:42",
         "last_announcement": "2026-12-27T11:13:00"
-    },
-    "IN-26-09481": {
-        "description": {
-            "INCIDENT_HEADING_EN": "High Rail Incident",
-            "INCIDENT_HEADING_CN": "高鐵事故",
-            "INCIDENT_DETAIL_EN": "Hong Kong West Kowloon Station Public Car Park now full",
-            "INCIDENT_DETAIL_CN": "香港西九龍站公眾停車場現已泊滿",
-            "LOCATION_EN": null,
-            "LOCATION_CN": null,
-            "DISTRICT_EN": null,
-            "DISTRICT_CN": null,
-            "DIRECTION_EN": null,
-            "DIRECTION_CN": null,
-            "NEAR_LANDMARK_EN": null,
-            "NEAR_LANDMARK_CN": null,
-            "BETWEEN_LANDMARK_EN": null,
-            "BETWEEN_LANDMARK_CN": null,
-            "LATITUDE": null,
-            "LONGITUDE": null
-        },
-        "message": {
-            "2026-12-25T11:10:00": {
-                "INCIDENT_STATUS_EN": "NEW",
-                "INCIDENT_STATUS_CN": "最新情況",
-                "ID": "152514",
-                "CONTENT_EN": "Hong Kong West Kowloon Station Public Car Park is now full. Please use public transport to reach the station.",
-                "CONTENT_CN": "香港西九龍站公眾停車場現已泊滿。請使用公共交通工具前往。"
-            }
-        },
-        "district": null,
-        "last_update": "2026-12-25T16:10:02",
-        "last_announcement": "2026-12-25T11:10:00"
     },
     "IN-26-09486": {
         "description": {
@@ -545,5 +520,69 @@
         "district": null,
         "last_update": "2026-12-28T07:10:24",
         "last_announcement": "2026-12-28T06:20:00"
+    },
+    "IN-26-09532": {
+        "description": {
+            "INCIDENT_HEADING_EN": "High Rail Incident",
+            "INCIDENT_HEADING_CN": "高鐵事故",
+            "INCIDENT_DETAIL_EN": "High Speed Rail adds temporary train trips",
+            "INCIDENT_DETAIL_CN": "高速鐵路加開臨時列車服務",
+            "LOCATION_EN": null,
+            "LOCATION_CN": null,
+            "DISTRICT_EN": null,
+            "DISTRICT_CN": null,
+            "DIRECTION_EN": null,
+            "DIRECTION_CN": null,
+            "NEAR_LANDMARK_EN": null,
+            "NEAR_LANDMARK_CN": null,
+            "BETWEEN_LANDMARK_EN": null,
+            "BETWEEN_LANDMARK_CN": null,
+            "LATITUDE": null,
+            "LONGITUDE": null
+        },
+        "message": {
+            "2026-12-28T15:24:00": {
+                "INCIDENT_STATUS_EN": "NEW",
+                "INCIDENT_STATUS_CN": "最新情況",
+                "ID": "152618",
+                "CONTENT_EN": "In response to demand, the High Speed Rail will add the following temporary train trips:\n\nFrom Hong Kong West Kowloon Station to Futian Station\n1, 2 and 3 January 2027: T5732, T5734, T5736, T5738, T5740, T5742, T5744, T5746, T5748, T5750, T5752, T5754 and T5764\n\nFrom Hong Kong West Kowloon Station to Beijingxi Station\n31 December 2026: G898 (Sleeper train)\nFrom Futian Station to Hong Kong West Kowloon Station\n1, 2 and 3 January 2027: T5731, T5733, T5735, T5737, T5739, T5741, T5743, T5745, T5747, T5749, T5751, T5753 and T5763\n\nFrom Beijingxi Station to Hong Kong West Kowloon Station\n31 December 2026: G897 (Sleeper train)\n\nTickets are available for purchase through the 12306 official website (12306.cn) or mobile app; appointed travel agents (Click here); or at Hong Kong West Kowloon Station.",
+                "CONTENT_CN": "配合客運需求，高速鐵路將加開以下臨時列車車次：\n\n由香港西九龍站前往福田站\n2027年1月1日、2日及3日：T5732、T5734、T5736、T5738、T5740、T5742、T5744、T5746、T5748、T5750、T5752、T5754及T5764\n\n由香港西九龍站前往北京西站\n12月31日：G898（臥鋪列車）\n\n由福田站前往香港西九龍站\n2027年1月1日、2日及3日：T5731、T5733、T5735、T5737、T5739、T5741、T5743、T5745、T5747、T5749、T5751、T5753及T5763\n\n由北京西站前往香港西九龍站\n12月31日：G897（臥鋪列車）\n\n你可透過12306官方網站(12306.cn)或手機應用程式、指定代理(按此)或前往香港西九龍站購買列車車票。\n\n有關列車服務詳情，請瀏覽12306官方網站(12306.cn)或手機應用程式、高速鐵路網頁及手機應用程式。"
+            }
+        },
+        "district": null,
+        "last_update": "2026-12-28T18:33:46",
+        "last_announcement": "2026-12-28T15:24:00"
+    },
+    "IN-26-09533": {
+        "description": {
+            "INCIDENT_HEADING_EN": "Ferry Incident",
+            "INCIDENT_HEADING_CN": "渡輪事故",
+            "INCIDENT_DETAIL_EN": "Emergency repair of vessels",
+            "INCIDENT_DETAIL_CN": "船隻緊急維修",
+            "LOCATION_EN": null,
+            "LOCATION_CN": null,
+            "DISTRICT_EN": null,
+            "DISTRICT_CN": null,
+            "DIRECTION_EN": null,
+            "DIRECTION_CN": null,
+            "NEAR_LANDMARK_EN": null,
+            "NEAR_LANDMARK_CN": null,
+            "BETWEEN_LANDMARK_EN": null,
+            "BETWEEN_LANDMARK_CN": null,
+            "LATITUDE": null,
+            "LONGITUDE": null
+        },
+        "message": {
+            "2026-12-28T15:43:00": {
+                "INCIDENT_STATUS_EN": "UPDATED",
+                "INCIDENT_STATUS_CN": "更新情況",
+                "ID": "152621",
+                "CONTENT_EN": "Due to emergency repair of vessels, the following ferry services are adjusted during 29 December 2026 to 31 December 2026:\n\nSun Ferry Services Company Limited\n\n‘Inter Islands (Peng Chau – Mui Wo – Chi Ma Wan – Cheung Chau)’ Route:\n- Chi Ma Wan to Mui Wo and Peng Chau: Sailing departing at 11:10 a.m. is cancelled\n- Cheung Chau to Peng Chau: Sailing departing at 10:50 a.m. will omit Chi Ma Wan.",
+                "CONTENT_CN": "因船隻緊急維修，以下渡輪服務於2026年12月29日至2026年12月31日期間作出調整：\n\n新渡輪服務有限公司\n\n「橫水渡(坪洲-梅窩-芝麻灣-長洲)」航線：\n-芝麻灣至梅窩及坪洲：原定於上11時10分開出的航班取消\n-長洲至坪洲：原定於上10時50分開出的航班將不停靠芝麻灣碼頭。"
+            }
+        },
+        "district": null,
+        "last_update": "2026-12-28T18:33:46",
+        "last_announcement": "2026-12-28T15:43:00"
     }
 }
